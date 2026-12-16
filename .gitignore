@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+# Eigene Finanzdaten gehören NIE ins Repo
+*.haushalt.json
+haushalt-backup-*.json
+haushalt-aktuell.json
+Haushalt/
+*.tsbuildinfo
